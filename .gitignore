@@ -1,0 +1,22 @@
+# Build outputs and packaged releases
+.build/
+dist/
+release/
+build/
+DerivedData/
+native/SnapNameApp/DerivedData/
+native/SnapNameApp/build.log
+
+# Local runtimes, downloads, and model weights
+.vendor/
+.venv*/
+fastvlm-local/
+native/SnapNameApp/FastVLM/model/
+
+# Python and editor noise
+__pycache__/
+*.py[cod]
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
